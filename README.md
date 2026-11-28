@@ -8,7 +8,7 @@
 
 This is a small demo chat room project created with NextJS and Firebase.
 
-![img](https://github.com/RedCarpG/DOCS/blob/main/website_chat_room_demo/GlobalChatRoomDemo.png?raw=true)
+![img](https://raw.githubusercontent.com/RedCarpG/assets/main/website_chat_room_demo/GlobalChatRoomDemo.png)
 
 ### Compatability
 
